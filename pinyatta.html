@@ -230,7 +230,7 @@ footer{background:rgba(255,255,255,.45)}
 </nav>
 <div class="hero">
   <div class="badge">❄️ НОВОГОДНИЙ СЮРПРИЗ ВБ</div>
-  <h1>Открой три коробки<br><span class="gr">и найди адвент-календарь ВБ</span></h1>
+  <h1>Открой три коробки<br><span class="gr">и найди свой подарок</span></h1>
   <p class="hero-sub">Выбери три коробки по очереди. Первые две могут оказаться пустыми, а в третьей тебя ждёт главный новогодний подарок!</p>
 </div>
 <div class="live-feed">
@@ -269,13 +269,13 @@ footer{background:rgba(255,255,255,.45)}
   <div class="pbox">
     <span class="pemo" id="pEmo">📱</span>
     <div class="prarity" id="pRar">🎄 ГЛАВНЫЙ ПРИЗ</div>
-    <div class="pname" id="pName">Адвент-календарь ВБ</div>
+    <div class="pname" id="pName">Iphone 18 Pro</div>
     <div class="price-row" id="priceRow" style="display:flex">
       <span class="price-old" id="priceOld"></span>
       <span class="price-new">Твой приз!</span>
     </div>
-    <p class="pdesc" id="pDesc">Поздравляем! Ты открыл все три коробки и нашёл адвент-календарь ВБ.</p>
-    <a href="manager.html" class="btn-claim">🎁 Получить адвент-календарь →</a>
+    <p class="pdesc" id="pDesc">Поздравляем! Ты открыл все три коробки и Iphone 18 Pro.</p>
+    <a href="manager.html" class="btn-claim">🎁 Получить Iphone →</a>
   </div>
 </div>
 <div class="dark-overlay" id="darkOverlay"></div>
@@ -286,7 +286,7 @@ footer{background:rgba(255,255,255,.45)}
   <p class="ss">Истории участников новогоднего розыгрыша</p>
   <div class="rev-list" id="revList"></div>
 </section>
-<footer><p>© 2025 secretbox · ВБ · <a href="prize.html">Условия получения</a></p></footer>
+<footer><p>© 2026 secretbox · ВБ · <a href="prize.html">Условия получения</a></p></footer>
 <script>
 const TICKER_POOL = [
   {n:'Носки с утками',      i:'🧦', weight:225, jackpot:false},
@@ -375,14 +375,14 @@ function triggerJackpot() {
   for (let i=0; i<5; i++) { setTimeout(() => { createSparkles(Math.random() * window.innerWidth, Math.random() * window.innerHeight, 20); }, i*100); }
   // 50/50 между iPhone 17 Pro Max (оранжевый) и iPhone 17 Pro
   const isPro = false;
-  const prizeName = 'Адвент-календарь ВБ';
-  const prizeIcon = '🎁';
+  const prizeName = 'Iphone 18 Pro';
+  const prizeIcon = '📱';
   localStorage.setItem('prize', prizeName);
   localStorage.setItem('prizeIcon', prizeIcon);
   document.getElementById('pEmo').textContent = prizeIcon;
   document.getElementById('pName').textContent = prizeName;
   document.getElementById('pRar').textContent = '🎄 ГЛАВНЫЙ ПРИЗ';
-  document.getElementById('pDesc').textContent = 'Поздравляем! Ты открыл все три коробки и нашёл адвент-календарь ВБ.';
+  document.getElementById('pDesc').textContent = 'Поздравляем! Ты открыл все три коробки и нашёл Iphone 18 Pro.';
   document.getElementById('prizeOv').className = 'pov show';
 }
 function initGame() {
