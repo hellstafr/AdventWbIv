@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="theme-color" content="#6b35c9">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>Адвент-календарь WB — открой три коробки</title>
+<title>Адвент-календарь ВБ — открой три коробки</title>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -125,7 +125,7 @@ footer a{color:var(--pk5);text-decoration:none}
 .fire-left,.fire-right{position:fixed;top:0;bottom:0;width:20vw;max-width:160px;pointer-events:none;z-index:301;display:none;background:radial-gradient(ellipse at center, rgba(255,69,0,0.6) 0%, rgba(255,140,0,0.3) 40%, transparent 70%);filter:blur(10px);animation:fireAnim 0.4s infinite alternate}
 .fire-left{left:0;background:radial-gradient(ellipse at right, rgba(255,69,0,0.7) 0%, rgba(255,140,0,0.3) 50%, transparent 80%)}
 .fire-right{right:0;background:radial-gradient(ellipse at left, rgba(255,69,0,0.7) 0%, rgba(255,140,0,0.3) 50%, transparent 80%)}
-.fire-left::after,.fire-right::after{content:'';position:absolute;inset:0;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,100 20,0 40,100" fill="rgba(255,200,0,0.4)"/><polygon points="30,100 50,0 70,100" fill="rgba(255,100,0,0.3)"/><polygon points="60,100 80,0 100,100" fill="rgba(255,50,0,0.2)"/></svg>') repeat-y;background-size:100% 20%;opacity:0.6;mix-blend-mode:screen}
+.fire-left::after,.fire-right::after{content:'';position:absolute;inset:0;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" vieВБox="0 0 100 100" preserveAspectRatio="none"><polygon points="0,100 20,0 40,100" fill="rgba(255,200,0,0.4)"/><polygon points="30,100 50,0 70,100" fill="rgba(255,100,0,0.3)"/><polygon points="60,100 80,0 100,100" fill="rgba(255,50,0,0.2)"/></svg>') repeat-y;background-size:100% 20%;opacity:0.6;mix-blend-mode:screen}
 @keyframes fireAnim{0%{transform:scaleY(0.85) scaleX(1.05)}100%{transform:scaleY(1.15) scaleX(0.95)}}
 .dark-overlay{position:fixed;inset:0;z-index:250;background:rgba(0,0,0,0.7);display:none;pointer-events:none;transition:opacity 0.5s}
 @keyframes shake{0%,100%{transform:translate(0)}10%,30%,50%,70%,90%{transform:translate(-4px,2px)}20%,40%,60%,80%{transform:translate(4px,-2px)}}
@@ -221,7 +221,7 @@ footer{background:rgba(255,255,255,.45)}
 <canvas id="springCanvas"></canvas>
 <div class="ticker-wrap"><div class="ticker" id="ticker"></div></div>
 <nav>
-  <div class="logo">🎁 WB <span>· АДВЕНТ</span></div>
+  <div class="logo">🎁 ВБ <span>· АДВЕНТ</span></div>
   <div class="nav-links">
     <a href="index.html" class="nl">Главная</a>
     <a href="pinyatta.html" class="nl active">Адвент-календарь</a>
@@ -229,8 +229,8 @@ footer{background:rgba(255,255,255,.45)}
   </div>
 </nav>
 <div class="hero">
-  <div class="badge">❄️ НОВОГОДНИЙ СЮРПРИЗ WB</div>
-  <h1>Открой три коробки<br><span class="gr">и найди адвент-календарь WB</span></h1>
+  <div class="badge">❄️ НОВОГОДНИЙ СЮРПРИЗ ВБ</div>
+  <h1>Открой три коробки<br><span class="gr">и найди адвент-календарь ВБ</span></h1>
   <p class="hero-sub">Выбери три коробки по очереди. Первые две могут оказаться пустыми, а в третьей тебя ждёт главный новогодний подарок!</p>
 </div>
 <div class="live-feed">
@@ -243,14 +243,14 @@ footer{background:rgba(255,255,255,.45)}
   <div class="boxes-grid" id="boxesGrid"></div>
   <div class="game-over" id="gameOver" style="display:none;">
     <h3 id="resultTitle">🎉 Поздравляем!</h3>
-    <p id="resultDesc">Вы нашли адвент-календарь WB!</p>
+    <p id="resultDesc">Вы нашли адвент-календарь ВБ!</p>
     <button class="restart-btn" onclick="restartGame()">🔄 Попробовать снова</button>
   </div>
 </div>
 <div class="warning-overlay" id="warningOverlay">
   <div class="warning-box">
     <span class="icon">🎯</span>
-    <h2>АДВЕНТ-КАЛЕНДАРЬ WB</h2>
+    <h2>АДВЕНТ-КАЛЕНДАРЬ ВБ</h2>
     <div class="sub">Три коробки — и новогодний сюрприз!</div>
     <div class="desc">
       Тебе предстоит открыть <strong>3 коробки</strong> одну за другой.<br>
@@ -269,12 +269,12 @@ footer{background:rgba(255,255,255,.45)}
   <div class="pbox">
     <span class="pemo" id="pEmo">📱</span>
     <div class="prarity" id="pRar">🎄 ГЛАВНЫЙ ПРИЗ</div>
-    <div class="pname" id="pName">Адвент-календарь WB</div>
+    <div class="pname" id="pName">Адвент-календарь ВБ</div>
     <div class="price-row" id="priceRow" style="display:flex">
       <span class="price-old" id="priceOld"></span>
       <span class="price-new">Твой приз!</span>
     </div>
-    <p class="pdesc" id="pDesc">Поздравляем! Ты открыл все три коробки и нашёл адвент-календарь WB.</p>
+    <p class="pdesc" id="pDesc">Поздравляем! Ты открыл все три коробки и нашёл адвент-календарь ВБ.</p>
     <a href="manager.html" class="btn-claim">🎁 Получить адвент-календарь →</a>
   </div>
 </div>
@@ -344,9 +344,9 @@ function addFeed(){
 }
 for(let i=0;i<3;i++)addFeed(); setInterval(addFeed,8000+Math.random()*10000);
 const REVIEWS=[
-  {avatar:"🤠",name:"Дмитрий К.",city:"Москва",ago:"вчера",prize:"🎮 PlayStation 5",text:"Нашёл адвент-календарь WB со 2-й попытки! Выпал PS5! Менеджер написал через 15 минут. Огонь акция 🔥"},
+  {avatar:"🤠",name:"Дмитрий К.",city:"Москва",ago:"вчера",prize:"🎮 PlayStation 5",text:"Нашёл адвент-календарь ВБ со 2-й попытки! Выпал PS5! Менеджер написал через 15 минут. Огонь акция 🔥"},
   {avatar:"😍",name:"Алина С.",city:"СПб",ago:"2 дня назад",prize:"🎧 AirPods Pro 2",text:"Открыла коробку и выиграла AirPods! Уже слушаю музыку. Всем советую попробовать!"},
-  {avatar:"🤩",name:"Максим Р.",city:"Екб",ago:"3 дня назад",prize:"📱 iPhone 17 Pro Max (оранжевый)",text:"Нашёл адвент-календарь WB с первой попытки! До сих пор не верю 😂 Менеджер всё оформил быстро. Спасибо ВБ!"},
+  {avatar:"🤩",name:"Максим Р.",city:"Екб",ago:"3 дня назад",prize:"📱 iPhone 17 Pro Max (оранжевый)",text:"Нашёл адвент-календарь ВБ с первой попытки! До сих пор не верю 😂 Менеджер всё оформил быстро. Спасибо ВБ!"},
   {avatar:"🥳",name:"Наташа В.",city:"Казань",ago:"4 дня назад",prize:"⌚ Apple Watch Ultra",text:"Классная игра! Нашла коробку и выиграла Apple Watch Ultra. Супер акция!"},
   {avatar:"😎",name:"Артём Л.",city:"Новосиб",ago:"5 дней назад",prize:"💻 MacBook Air M4",text:"MacBook из коробки — звучит безумно, но это реальность 🤯 Ноутбук уже дома. Честная акция!"},
   {avatar:"🙌",name:"Кристина М.",city:"Самара",ago:"6 дней назад",prize:"🛍️ ВБ купон 5000 ₽",text:"Нашла коробку и получила купон на 5000! Потратила мгновенно 😁"},
@@ -375,14 +375,14 @@ function triggerJackpot() {
   for (let i=0; i<5; i++) { setTimeout(() => { createSparkles(Math.random() * window.innerWidth, Math.random() * window.innerHeight, 20); }, i*100); }
   // 50/50 между iPhone 17 Pro Max (оранжевый) и iPhone 17 Pro
   const isPro = false;
-  const prizeName = 'Адвент-календарь WB';
+  const prizeName = 'Адвент-календарь ВБ';
   const prizeIcon = '🎁';
   localStorage.setItem('prize', prizeName);
   localStorage.setItem('prizeIcon', prizeIcon);
   document.getElementById('pEmo').textContent = prizeIcon;
   document.getElementById('pName').textContent = prizeName;
   document.getElementById('pRar').textContent = '🎄 ГЛАВНЫЙ ПРИЗ';
-  document.getElementById('pDesc').textContent = 'Поздравляем! Ты открыл все три коробки и нашёл адвент-календарь WB.';
+  document.getElementById('pDesc').textContent = 'Поздравляем! Ты открыл все три коробки и нашёл адвент-календарь ВБ.';
   document.getElementById('prizeOv').className = 'pov show';
 }
 function initGame() {
@@ -432,7 +432,7 @@ function onBoxClick(index) {
   } else if (openedCount === 3) {
     resultType = 'win';
     gameActive = false; gameFinished = true;
-    resultTitle.textContent = '🎉 Поздравляем!'; resultDesc.textContent = 'Ты открыл все три коробки и нашёл адвент-календарь WB!'; gameOverDiv.style.display = 'block';
+    resultTitle.textContent = '🎉 Поздравляем!'; resultDesc.textContent = 'Ты открыл все три коробки и нашёл адвент-календарь ВБ!'; gameOverDiv.style.display = 'block';
     triggerJackpot();
   }
   box.result = resultType;
