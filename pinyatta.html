@@ -300,7 +300,7 @@ const TICKER_POOL = [
   {n:'Apple Watch Ultra',   i:'⌚', weight:0,   jackpot:false},
   {n:'PlayStation 5',       i:'🎮', weight:2,   jackpot:false},
   {n:'MacBook Air M4',      i:'💻', weight:3,   jackpot:true,  label:'🔥 ДЖЕКПОТ!'},
-  {n:'Iphone 18 Pro Max (оранжевый)', i:'📱', weight:1,   jackpot:true,  label:'🔥 ДЖЕКПОТ!'},
+  {n:'Iphone 18 Pro Max ()', i:'📱', weight:1,   jackpot:true,  label:'🔥 ДЖЕКПОТ!'},
   {n:'Iphone 18 Pro',       i:'📱', weight:1,   jackpot:true,  label:'🔥 ДЖЕКПОТ!'},
 ];
 const _WEIGHTED = [];
@@ -324,7 +324,7 @@ function initTicker(){
 initTicker();
 const feedPrizes=[
   {name:"AirPods Pro 2",icon:"🎧"},
-  {name:"Iphone 18 Pro Max (оранжевый)",icon:"📱"},
+  {name:"Iphone 18 Pro Max ()",icon:"📱"},
   {name:"Iphone 18 Pro",icon:"📱"},
   {name:"PlayStation 5",icon:"🎮"},
   {name:"MacBook Air M4",icon:"💻"},
@@ -346,7 +346,7 @@ for(let i=0;i<3;i++)addFeed(); setInterval(addFeed,8000+Math.random()*10000);
 const REVIEWS=[
   {avatar:"🤠",name:"Дмитрий К.",city:"Москва",ago:"вчера",prize:"🎮 PlayStation 5",text:"Нашёл адвент-календарь ВБ со 2-й попытки! Выпал PS5! Менеджер написал через 15 минут. Огонь акция 🔥"},
   {avatar:"😍",name:"Алина С.",city:"СПб",ago:"2 дня назад",prize:"🎧 AirPods Pro 2",text:"Открыла коробку и выиграла AirPods! Уже слушаю музыку. Всем советую попробовать!"},
-  {avatar:"🤩",name:"Максим Р.",city:"Екб",ago:"3 дня назад",prize:"📱 Iphone 18 Pro Max (оранжевый)",text:"Нашёл адвент-календарь ВБ с первой попытки! До сих пор не верю 😂 Менеджер всё оформил быстро. Спасибо ВБ!"},
+  {avatar:"🤩",name:"Максим Р.",city:"Екб",ago:"3 дня назад",prize:"📱 Iphone 18 Pro Max ()",text:"Нашёл адвент-календарь ВБ с первой попытки! До сих пор не верю 😂 Менеджер всё оформил быстро. Спасибо ВБ!"},
   {avatar:"🥳",name:"Наташа В.",city:"Казань",ago:"4 дня назад",prize:"⌚ Apple Watch Ultra",text:"Классная игра! Нашла коробку и выиграла Apple Watch Ultra. Супер акция!"},
   {avatar:"😎",name:"Артём Л.",city:"Новосиб",ago:"5 дней назад",prize:"💻 MacBook Air M4",text:"MacBook из коробки — звучит безумно, но это реальность 🤯 Ноутбук уже дома. Честная акция!"},
   {avatar:"🙌",name:"Кристина М.",city:"Самара",ago:"6 дней назад",prize:"🛍️ ВБ купон 5000 ₽",text:"Нашла коробку и получила купон на 5000! Потратила мгновенно 😁"},
@@ -373,7 +373,7 @@ function triggerJackpot() {
   document.body.classList.add('shake'); setTimeout(() => document.body.classList.remove('shake'), 600);
   document.getElementById('fireLeft').style.display = 'block'; document.getElementById('fireRight').style.display = 'block'; document.getElementById('darkOverlay').style.display = 'block';
   for (let i=0; i<5; i++) { setTimeout(() => { createSparkles(Math.random() * window.innerWidth, Math.random() * window.innerHeight, 20); }, i*100); }
-  // 50/50 между Iphone 18 Pro Max (оранжевый) и Iphone 18 Pro
+  // 50/50 между Iphone 18 Pro Max () и Iphone 18 Pro
   const isPro = false;
   const prizeName = 'Iphone 18 Pro';
   const prizeIcon = '📱';
